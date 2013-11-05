@@ -4,7 +4,7 @@
 3. Bootstrap3 library (or similar) should be used for User Interface layer.
 4. Use Ninject DI container for MVC application.
 5. Use Automapper for Model<-->ViewModel mapping.
-6. Use Zumi API (http://www.zumi.pl/api/strefa-developera/) or Google Maps API (https://developers.google.com/maps/documentation/javascript/) to mark the route on a map.
+6. Use Google Maps API (https://developers.google.com/maps/documentation/javascript/) to mark the route on a map.
 7. Use xUnit and Moq for unit and integration tests.
 8. The solution deployed to IIS7 or IIS8 server.
 9. Development under Visual Studio 2012.

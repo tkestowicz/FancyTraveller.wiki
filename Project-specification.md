@@ -9,6 +9,7 @@
 8. The solution deployed to IIS7 or IIS8 server.
 9. Development under Visual Studio 2012.
 10. Tracing the shortest route should be done using Dijkstra algorithm.
+11. Knowledge base for the algorithm should contain data with average distances between cities in Poland or/and countries/cities in the whole EU. 
 
 ## Functional requirements
 1. A user should be able to find the shortest route between points A and B.

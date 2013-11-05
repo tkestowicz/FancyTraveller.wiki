@@ -2,7 +2,7 @@
 1. Web application written in C# with ASP.NET MVC 4.
 2. Data should be stored in one of these NoSQL databases: MongoDB (preffered), CouchDB, RavenDB.
 3. Bootstrap3 library (or similar) should be used for User Interface layer.
-4. Use Autofac or Ninject DI container.
+4. Use Ninject DI container for MVC application.
 5. Use Automapper for Model<-->ViewModel mapping.
 6. Use Zumi API (http://www.zumi.pl/api/strefa-developera/) or Google Maps API (https://developers.google.com/maps/documentation/javascript/) to mark the route on a map.
 7. Use xUnit and Moq for unit and integration tests.

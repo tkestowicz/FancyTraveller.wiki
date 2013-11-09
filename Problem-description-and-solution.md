@@ -2,7 +2,7 @@
 
 The main problem is to find the shortest way from one city to another. 
 
-**Requirements:**
+**Business Requirements:**
 
 - User is able to choose startup city
 - User is able to choose destination city

@@ -12,3 +12,19 @@ The main problem is to find the shortest way from one city to another.
 ### **Solution:**
 
 Our project is based on a Dijkstra's algorithm which allows to find the shortest way between chosen cities. 
+
+Here is a sample graph (all cities are connected in both directions - in real life it is a normal situation, in graphs it is not):
+
+![3 cities](http://mjedrzejewski.files.wordpress.com/2013/11/dijkstra1.png)
+
+The distances are:
+
+- between 1 and 2 -> 4 km
+- between 1 and 3 -> 2 km
+- between 2 and 3 -> 1 km
+
+We need to move from city number 1 to city number 2. We take 2 possibilities into consideration:
+- first -> we move directly from city 1 to 2 with edge cost of 4
+- second -> we move from city 1 to 2 with a "stamp" in city 3. The full cost is 3
+
+Customer can see the difference between two solutions. In this case direct route is longer than indirect.

@@ -31,7 +31,7 @@ Customer can see the difference between two solutions. In this case direct route
 
 Let's look into another example (now, there is only a way from 3 to 1, there is no way from 1 to 3)
 
-![3 cities](http://mjedrzejewski.files.wordpress.com/2013/11/dijkstra2.png)
+![3 cities, one direction between 1 and 3](http://mjedrzejewski.files.wordpress.com/2013/11/dijkstra2.jpg)
 
 The distances are:
 

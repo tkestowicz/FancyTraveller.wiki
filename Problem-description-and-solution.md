@@ -45,7 +45,7 @@ We need to move from city number 1 to city number 2. We take only 1 possibility 
 
 Customer can only choose the direct way.
 
-### **Prototype**
+### **Prototype:**
 
 We have designed the first prototype, which shows the main UI up to the business requirements.
 

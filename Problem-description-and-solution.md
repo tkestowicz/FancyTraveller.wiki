@@ -28,3 +28,20 @@ We need to move from city number 1 to city number 2. We take 2 possibilities int
 - second -> we move from city 1 to 2 with a "stamp" in city 3. The full cost is 3
 
 Customer can see the difference between two solutions. In this case direct route is longer than indirect.
+
+Let's look into another example (now, there is only a way from 3 to 1, there is no way from 1 to 3)
+
+![3 cities](http://mjedrzejewski.files.wordpress.com/2013/11/dijkstra2.png)
+
+The distances are:
+
+- between 1 and 2 -> 4 km
+- between 3 and 1 -> 2 km
+- between 2 and 3 -> 1 km
+
+We need to move from city number 1 to city number 2. We take only 1 possibility into consideration:
+- first -> we move directly from city 1 to 2 with edge cost of 4
+- we can not move indirect through the 3 city, because there is no available way.
+
+Customer can only choose the direct way.
+

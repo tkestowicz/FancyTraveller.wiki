@@ -11,9 +11,9 @@ _Observe that subject to these conventions, an instance of the shortest path pro
 
 _As far as optimal solutions (paths) are concerned, we have to distinguish between three basic situations:_
 
-    _An optimal solution exists._
-    _No optimal solution exits because there are no feasible solutions._
-    _No optimal solution exists because the length of feasible paths from city 1 to city n is unbounded from below._
+   *  _An optimal solution exists._
+*     _No optimal solution exits because there are no feasible solutions._
+*     _No optimal solution exists because the length of feasible paths from city 1 to city n is unbounded from below._
 
 _Ideally then, algorithms designed for the solution of shortest path problems should be capable of handling these three cases._ [1]
 

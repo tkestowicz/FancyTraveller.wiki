@@ -11,7 +11,7 @@ The main problem is to find the shortest way from one city to another. The objec
 
 ### **Solution:**
 
-The project is based on the - greedy algorithm - _Dijkstra's algorithm_ - which allows to find the shortest way between chosen cities. 
+The project is based on the greedy algorithm - _Dijkstra's algorithm_ - which allows to find the shortest way between chosen cities. 
 
 Here is a sample graph (all cities are connected in both directions - in real life it is a normal situation, in graphs it is not):
 

@@ -1,6 +1,11 @@
 ### **Problem description:**
 
-The main problem is to find the shortest way from one city to another. The objective function is a kind of function which is responsible for describing the cost of distance between chosen cities according to a single distance defined between each pair of two cities. The process optimization decreases the cost of the travelled distance. Cost is measured with kilometers. Computational complexity depends on the number of cities and distances between them.
+The main problem is to find the shortest way from one city to another. The process optimization decreases the cost of the travelled distance. Cost is measured with kilometers. Computational complexity depends on the number of cities and distances between them.
+
+
+_The objective is to find the shortest path from a given city h, called home, to a given city d, called destination. The length of a path is assumed to be equal to the sum of the lengths of the links between consecutive cities on the path. With no loss of generality we assume that h=1 and d=n. So the basic question is: what is the shortest path from city 1 to city n?_
+
+_To be able to cope easily with situations where the problem is not feasible (there is no path from city 1 to city n) we deploy the convention that if there is no direct link from city i to city j then D(i,j) is equal to infinity. Accordingly, should we conclude that the length of the shortest path from node i to node j is equal to infinity, the implication would be that there is no (feasible) path from node i to node j._ [1]
 
 **Business Requirements:**
 
@@ -50,3 +55,6 @@ Customer can only choose the direct way.
 We have designed the first prototype, which shows the main UI up to the business requirements.
 
 ![Main UI](http://mjedrzejewski.files.wordpress.com/2013/11/3254987.png)
+
+### **References:**
+[1] [http://www.ms.unimelb.edu.au/~moshe/620-261/dijkstra/dijkstra.html](http://www.ms.unimelb.edu.au/~moshe/620-261/dijkstra/dijkstra.html)

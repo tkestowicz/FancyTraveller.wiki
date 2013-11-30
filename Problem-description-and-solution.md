@@ -1,6 +1,6 @@
 ### **Problem description:**
 
-The main problem is to find the shortest way from one city to another. The objective function is a kind of function which is responsible for describing the cost of distance between chosen cities according to defined single distance between each pair of two cities. The process optimization decreases the cost of the travelled distance. Cost is measured in kilometers.
+The main problem is to find the shortest way from one city to another. The objective function is a kind of function which is responsible for describing the cost of distance between chosen cities according to defined single distance between each pair of two cities. The process optimization decreases the cost of the travelled distance. Cost is measured with kilometers.
 
 **Business Requirements:**
 

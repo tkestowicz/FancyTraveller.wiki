@@ -2,6 +2,7 @@
 
 The main problem is to find the shortest way from one city to another. The process optimization decreases the cost of the travelled distance. Cost is measured with kilometers. Computational complexity depends on the number of cities and distances between them.
 
+![objective function](http://mjedrzejewski.files.wordpress.com/2013/12/objective-function.png)[1]
 
 (...)_The objective is to find the shortest path from a given city h, called home, to a given city d, called destination. The length of a path is assumed to be equal to the sum of the lengths of the links between consecutive cities on the path. With no loss of generality we assume that h=1 and d=n. So the basic question is: what is the shortest path from city 1 to city n?_
 
@@ -15,7 +16,7 @@ _As far as optimal solutions (paths) are concerned, we have to distinguish betwe
 *     _No optimal solution exits because there are no feasible solutions._
 *     _No optimal solution exists because the length of feasible paths from city 1 to city n is unbounded from below._
 
-_Ideally then, algorithms designed for the solution of shortest path problems should be capable of handling these three cases._(...) [1]
+_Ideally then, algorithms designed for the solution of shortest path problems should be capable of handling these three cases._(...) [2]
 
 **Business Requirements:**
 
@@ -67,4 +68,5 @@ We have designed the first prototype, which shows the main UI up to the business
 ![Main UI](http://mjedrzejewski.files.wordpress.com/2013/11/3254987.png)
 
 ### **References:**
-[1] [http://www.ms.unimelb.edu.au/~moshe/620-261/dijkstra/dijkstra.html](http://www.ms.unimelb.edu.au/~moshe/620-261/dijkstra/dijkstra.html)
+[1] [http://etacar.put.poznan.pl/piotr.sawicki/Dydaktyka/Zstd/Prezentacje/Probl_siec_cz1.pdf](http://etacar.put.poznan.pl/piotr.sawicki/Dydaktyka/Zstd/Prezentacje/Probl_siec_cz1.pdf)
+[2] [http://www.ms.unimelb.edu.au/~moshe/620-261/dijkstra/dijkstra.html](http://www.ms.unimelb.edu.au/~moshe/620-261/dijkstra/dijkstra.html)

@@ -1,7 +1,7 @@
 ![TKestowicz](http://mjedrzejewski.files.wordpress.com/2013/11/tkest.png)
 
 - .NET Developer
-- over 4 years experience in .NET platform
+- over 4 years experience in web development
 - working with MVC 3, 4, Bootstrap, Angular.js, Telerik, jQuery
 
 - [Tymoteusz Kestowicz Home Page](http://tymoteuszkestowicz.com/)
